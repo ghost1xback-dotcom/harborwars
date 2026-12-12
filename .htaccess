@@ -1,0 +1,12 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^api/ai/manager/?$ index.php?api=ai_manager [QSA,L]
+    RewriteRule ^api/ai/diplomacy/?$ index.php?api=ai_diplomacy [QSA,L]
+    RewriteRule ^game\.html$ index.php [QSA,L]
+</IfModule>
+
+<FilesMatch "^(config\.php)$">
+    Require all denied
+</FilesMatch>
